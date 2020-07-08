@@ -8,7 +8,7 @@ That may be lazy.
 
 > This is a paragraph.
 >
-> > A nested blockquote.
+>> A nested blockquote.
 >
 > ### Headers work
 >
