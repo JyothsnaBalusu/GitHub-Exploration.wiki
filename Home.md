@@ -13,4 +13,4 @@ NOTE DESCRIPTION
 </div>
 
 ![image alternative text](https://github.com/JyothsnaBalusu/GitHub-Exploration/blob/master/GIF-optimize.gif){: .shadow}
-Note
+
